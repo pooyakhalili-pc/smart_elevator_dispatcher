@@ -1,0 +1,11 @@
+# ModelSim / QuestaSim generated files
+work/
+transcript
+vsim.wlf
+*.wlf
+*.vstf
+*.mti
+*.cr.mti
+*.mpf
+*.qpf
+*.qsf
